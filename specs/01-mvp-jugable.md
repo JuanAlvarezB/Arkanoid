@@ -1,6 +1,6 @@
 # SPEC 01 — MVP jugable de Arkanoid
 
-> **Estado:** Borrador
+> **Estado:** Aprobado
 > **Depende de:** ninguna
 > **Fecha:** 2026-11-30
 > **Objetivo:** Un Arkanoid de un solo nivel jugable en el navegador, con pala, bola, pared de bloques, vidas, puntuación, pausa y pantallas de inicio, victoria y game over.
